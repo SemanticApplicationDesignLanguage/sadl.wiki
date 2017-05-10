@@ -1,0 +1,12 @@
+# Introduction
+The _Semantic Application Design Language_ (SADL) is both a controlled-English language for capturing semantic models, which are translated automatically to the Web Ontology Language (OWL), and an integrated development environment (IDE) that facilitates authoring knowledge bases in the SADL language. This repository contains the Java source code for the SADL grammar and for the Eclipse-based IDE. SADL is Open Source under the Eclipse Public License. SADL documentation still resides on [SourceForge.net](http://sadl.sourceforge.net/).
+
+# SADL Topics
+A number of topics describing authoring semantic models in SADL and writing requirements in SRL are available. These include the following.
+* Capturing a Domain Model in SADL
+    * [Why an Ontology?](http://sadl.sourceforge.net/sadl3/WhyAnOntology.html)
+    * [Foundational Concepts](http://sadl.sourceforge.net/sadl3/FoundationalConcepts.html)
+    * [The Web Ontology Language (OWL) and the Semantic Application Design Language (SADL)](http://sadl.sourceforge.net/sadl3/OwlAndSadl.html)
+    * [Leveraging OWL: SADL Constructs Useful in Building Models](http://sadl.sourceforge.net/sadl3/SadlConstructs.html)
+    * [Appendix A: The SADL Grammar] (http://sadl.sourceforge.net/sadl3/SadlGrammar.rtf)
+    * [Appendix B: SADL Preferences] (http://sadl.sourceforge.net/sadl3/SadlPreferences.html)
