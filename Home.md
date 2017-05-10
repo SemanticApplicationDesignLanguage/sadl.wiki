@@ -1,1 +1,1 @@
-Welcome to the sadlos2 wiki!
+Welcome to the SADL Wiki! Please select from the pages listed to the right.
