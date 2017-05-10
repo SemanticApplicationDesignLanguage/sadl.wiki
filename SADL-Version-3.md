@@ -15,10 +15,10 @@ A number of topics describing authoring semantic models in SADL are available. T
         * [Unitted Quantities](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#UnittedQuantities)
         * [External Models](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#ExternalModels)
 * Testing, Debugging, and Managing Knowledge Bases
-    * Queries
-    * Tests
-    * Print
+    * Ask
+    * Test
     * Explain
+    * Print
     * Read
     * Write
     * Model Versioning and Version Control
