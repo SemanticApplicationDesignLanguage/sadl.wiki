@@ -10,5 +10,5 @@ A number of topics describing authoring semantic models in SADL are available. T
     * [Leveraging OWL: SADL Constructs Useful in Building Models](http://sadl.sourceforge.net/sadl3/SadlConstructs.html)
 * Testing, Debugging, and Managing Knowledge Bases
 * Additional Information
-    * [Appendix A: The SADL Grammar] (http://sadl.sourceforge.net/sadl3/SadlGrammar.rtf)
-    * [Appendix B: SADL Preferences] (http://sadl.sourceforge.net/sadl3/SadlPreferences.html)
+    * [Appendix A: The SADL Grammar](http://sadl.sourceforge.net/sadl3/SadlGrammar.rtf)
+    * [Appendix B: SADL Preferences](http://sadl.sourceforge.net/sadl3/SadlPreferences.html)
