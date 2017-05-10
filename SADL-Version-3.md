@@ -13,6 +13,7 @@ A number of topics describing authoring semantic models in SADL are available. T
         * [Typed Lists](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#TypedLists)
         * [Implied Properties](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#ImpliedProperties)
         * [Unitted Quantities](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#UnittedQuantities)
+        * [External Models](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#ExternalModels)
 * Testing, Debugging, and Managing Knowledge Bases
     * Queries
     * Tests
