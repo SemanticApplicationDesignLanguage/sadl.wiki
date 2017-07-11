@@ -8,7 +8,7 @@ A number of topics describing authoring semantic models in SADL are available. T
     * [Foundational Concepts](http://sadl.sourceforge.net/sadl3/FoundationalConcepts.html)
     * [The Web Ontology Language (OWL) and the Semantic Application Design Language (SADL)](http://sadl.sourceforge.net/sadl3/OwlAndSadl.html)
     * [Leveraging OWL: SADL Constructs Useful in Building Models](http://sadl.sourceforge.net/sadl3/SadlConstructs.html)
-        * Rules and Built-in Functions
+        * [Rules and Built-in Functions] (http://sadl.sourceforge.net/sadl3/SadlConstructs.html#Rules)
         * [Equations](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#Equations)
         * [Typed Lists](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#TypedLists)
         * [Implied Properties](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#ImpliedProperties)
