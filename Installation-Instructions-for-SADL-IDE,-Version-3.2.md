@@ -1,4 +1,4 @@
-Last revised 06/20/2018. Send questions and comments to A. W. Crapo ([A. W. Crapo](mailto:crapo@research.ge.com)crapo@research.ge.com).
+Last revised 06/20/2018. Send questions and comments to A. W. Crapo ([A. W. Crapo].
 
 ***
 
