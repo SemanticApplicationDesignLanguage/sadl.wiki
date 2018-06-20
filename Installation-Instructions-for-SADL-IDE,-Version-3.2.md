@@ -1,4 +1,7 @@
-### Last revised 06/20/2018. Send questions and comments to A. W. Crapo.
+Last revised 06/20/2018. Send questions and comments to A. W. Crapo ([A. W. Crapo](mailto:crapo@research.ge.com)crapo@research.ge.com).
+
+***
+
 1. If not already installed, install Java 1.8 from http://www.java.com  (Java 1.8 required!). (See How to check Java Version.)
 2. Download and install Eclipse Kepler (Eclipse Standard 4.3.x) from http://www.eclipse.org/downloads/ . (Note: if unable to install the SADL update in the next step due to missing requirements, install "Eclipse IDE for Java and DSL Developers", which will include the Xtext dependencies which are most likely the problem. Note also that Eclipse Neon has been found to work fine by some users.)
 3. Download the SADL V3 installation ZIP file from https://github.com/crapo/sadlos2/releases.
