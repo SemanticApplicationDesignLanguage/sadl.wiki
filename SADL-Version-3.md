@@ -15,6 +15,7 @@ A number of topics describing authoring semantic models in SADL are available. T
         * [Expanded Properties](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#ExpandedProperties)
         * [Unitted Quantities](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#UnittedQuantities)
         * [External Models](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#ExternalModels)
+        * [Capturing Equation Assumptions and Constraints Using Augmented Types](http://sadl.sourceforge.net/sadl3/AugmentedTypes.html)
     * [Named Structures as Instances of Implicit Classes](http://sadl.sourceforge.net/sadl3/NamedStructures.html)
 * Testing, Debugging, and Managing Knowledge Bases
     * Ask
