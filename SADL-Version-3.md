@@ -17,7 +17,7 @@ A number of topics describing authoring semantic models in SADL are available. T
         * [External Models](http://sadl.sourceforge.net/sadl3/SadlConstructs.html#ExternalModels)
         * [Capturing Equation Assumptions and Constraints Using Augmented Types](http://sadl.sourceforge.net/sadl3/AugmentedTypes.html)
     * [Named Structures as Instances of Implicit Classes](http://sadl.sourceforge.net/sadl3/NamedStructures.html)
-* Testing, Debugging, and Managing Knowledge Bases
+* [Testing, Debugging, and Managing Knowledge Bases](http://sadl.sourceforge.net/sadl3/SadlConstructs2.html)
     * Ask
     * Test
     * Explain
@@ -26,7 +26,7 @@ A number of topics describing authoring semantic models in SADL are available. T
     * Write
     * Model Versioning and Version Control
 * Browser-based IDE: Web SADL
-* Knowledge Server for Deploying Knowledge Bases for Programmatic Access
+* [Knowledge Server for Deploying Knowledge Bases for Programmatic Access](http://sadl.sourceforge.net/sadl3/KnowledgeServer.html)
 * Additional Information
     * [Appendix A: The SADL Grammar](http://sadl.sourceforge.net/sadl3/SadlGrammar.rtf)
     * [Appendix B: SADL Preferences](http://sadl.sourceforge.net/sadl3/SadlPreferences.html)
