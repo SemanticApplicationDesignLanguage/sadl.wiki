@@ -2,7 +2,7 @@ Last revised 04/28/2020. Send questions and comments to [A. W. Crapo](mailto:cra
 
 ***
 
-1. If not already installed, install Java 1.8 from <http://www.java.com> (Java 1.8 required!). (See [How to check Java Version](http://sadl.sourceforge.net/sadlv2release.html#CheckJavaVersion).)
+1. If not already installed, install Java 1.8 from <http://www.java.com> (Java 1.8 required!). (See [How to check Java Version](http://sadl.sourceforge.net/sadl3/CheckJavaVersion.html).)
 2. Download and install Eclipse from http://www.eclipse.org/downloads/ . (Note: Eclipse 2020-03 is recommended but other versions may work as well.)
 3. Download the latest SADL V3 installation ZIP file from https://github.com/crapo/sadlos2/releases.
 4. Start Eclipse, go to Help -> Install New Software. Click on Add...to create a new update site. Then click on Archive and browse to the ZIP file downloaded in step 3. Click OK to install SADL. Select all features, accept the license agreement, confirm installation and restart.
