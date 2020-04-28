@@ -5,28 +5,27 @@ Last revised 04/28/2020. Send questions and comments to [A. W. Crapo](mailto:cra
 1. If not already installed, install Java 1.8 from <http://www.java.com> (Java 1.8 required!). (See [How to check Java Version](http://sadl.sourceforge.net/sadl3/CheckJavaVersion.html).)
 2. Download and install Eclipse from http://www.eclipse.org/downloads/ . (Note: Eclipse 2020-03 is recommended but other versions may work as well.)
 3. Download the latest SADL V3 installation ZIP file from https://github.com/crapo/sadlos2/releases.
-4. Start Eclipse, go to Help -> Install New Software. Click on Add...to create a new update site. Then click on Archive and browse to the ZIP file downloaded in step 3. Click OK to install SADL. Select all features, accept the license agreement, confirm installation and restart.
+4. Start Eclipse, go to Help -> Install New Software. Click on Add... to create a new update site. Then click on Archive and browse to the ZIP file downloaded in step 3. Click OK to install SADL. Select all features, accept the license agreement, confirm installation and restart.
 5. Note that the Eclipse workspace path must NOT have any spaces or other non-URL compatible characters. If needed, switch to a different workspace on a valid (Unix-compatible) path (File -> Switch Workspace).
 
 To verify that SADL is properly installed, do the following:
-1. Create a new Eclipse General project◦File -> New -> Project...
+1. Create a new Eclipse General project
+    * File -> New -> Project...
     * General -> Project
     * Next
-    * Name the project, e.g., MyFirstProject (Do notput spaces or other non-URL compatible characters in the project name.)
+    * Name the project, e.g., MyFirstProject (Do not put spaces or other non-URL compatible characters in the project name.)
     * Finish
-
 2. Create a new SADL file 
-    * With the name of the project selected in the left-side Package Explorerwindow, either (If the Package Explorer isn't visible: Window -> Show View-> Package Explorer.)
+    * With the name of the project selected in the left-side Package Explorer window, do one of the following: (If the Package Explorer isn't visible: Window -> Show View-> Package Explorer.)
       * right-click on the project name and select New -> File on the popupmenu, or
       * select File -> New -> File from the menu bar
-
-    * Enter a file name ending in ".sadl", e.g., MyFirstModel.sadl (Donot put spaces or other non-URL compatible characters in the file name.)
+    * Enter a file name ending in ".sadl", e.g., MyFirstModel.sadl (Do not put spaces or other non-URL compatible characters in the file name.)
    * Finish
 
-3. The file should be opened in an editor window. There should be an errormarker  on thefirst line of the file. Clicking on the error marker should display themessage "mismatched input '<EOF>' expecting 'uri'.
-4. Click in the first line right after the error marker to place the focus inthe editor window and the cursor at the beginning of the first line. 
-5. Hold down the control key and press the space bar (the content assistrequest (CA) in Windows, check Window -> Preferences -> General -> Keys andfind Content Assist to check key binding)
-6. "uri" should be filled in as that is the first non-comment word in everySADL file. Type in a valid URI in double quotes or request CA again togenerate the default model URI. 
+3. The file should be opened in an editor window. There should be an error marker  on the first line of the file. Clicking on the error marker should display the message "mismatched input '<EOF>' expecting 'uri'.
+4. Click in the first line right after the error marker to place the focus in the editor window and the cursor at the beginning of the first line. 
+5. Hold down the control key and press the space bar (the content assist request (CA) in Windows, check Window -> Preferences -> General -> Keys and find Content Assist to check key binding)
+6. "uri" should be filled in as that is the first non-comment word in every SADL file. Type in a valid URI in double quotes or request CA again to generate the default model URI. 
 7. Type "alias" or request CA again and choose "alias" 
 8. Another request for CA will fill in the alias or prefix for the model(must be a single text string with no special characters)
 9. Add a period (.), the end of statement (EOS) character.
