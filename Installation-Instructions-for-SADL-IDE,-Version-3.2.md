@@ -10,18 +10,18 @@ Last revised 04/28/2020. Send questions and comments to [A. W. Crapo](mailto:cra
 
 To verify that SADL is properly installed, do the following:
 1. Create a new Eclipse General project◦File -> New -> Project...
-  * General -> Project
-  * Next
-  * Name the project, e.g., MyFirstProject (Do notput spaces or other non-URL compatible characters in the project name.)
-  * Finish
+    * General -> Project
+    * Next
+    * Name the project, e.g., MyFirstProject (Do notput spaces or other non-URL compatible characters in the project name.)
+    * Finish
 
 2. Create a new SADL file 
-  * With the name of the project selected in the left-side Package Explorerwindow, either (If the Package Explorer isn't visible: Window -> Show View-> Package Explorer.)
-    * right-click on the project name and select New -> File on the popupmenu, or
-    * select File -> New -> File from the menu bar
+    * With the name of the project selected in the left-side Package Explorerwindow, either (If the Package Explorer isn't visible: Window -> Show View-> Package Explorer.)
+      * right-click on the project name and select New -> File on the popupmenu, or
+      * select File -> New -> File from the menu bar
 
-  * Enter a file name ending in ".sadl", e.g., MyFirstModel.sadl (Donot put spaces or other non-URL compatible characters in the file name.)
- * Finish
+    * Enter a file name ending in ".sadl", e.g., MyFirstModel.sadl (Donot put spaces or other non-URL compatible characters in the file name.)
+   * Finish
 
 3. The file should be opened in an editor window. There should be an errormarker  on thefirst line of the file. Clicking on the error marker should display themessage "mismatched input '<EOF>' expecting 'uri'.
 4. Click in the first line right after the error marker to place the focus inthe editor window and the cursor at the beginning of the first line. 
