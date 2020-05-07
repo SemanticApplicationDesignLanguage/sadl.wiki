@@ -7,7 +7,7 @@ Last revised 05/06/2020. Send questions and comments to [A. W. Crapo](mailto:cra
 3. Download the latest SADL V3.3 installation ZIP file from https://github.com/crapo/sadlos2/releases.
 4. Start Eclipse, go to Help -> Install New Software. Click on Add... to create a new update site. Then click on Archive and browse to the ZIP file downloaded in step 3. Click OK to install SADL. Select all features, accept the license agreement, confirm installation and restart.
 5. Note that the Eclipse workspace path must NOT have any spaces or other non-URL compatible characters. If needed, switch to a different workspace on a valid (Unix-compatible) path (File -> Switch Workspace).
-6. Note: for WebSadl installation, see [see https://hub.docker.com/r/theiaide/sadl](https://hub.docker.com/r/theiaide/sadl).
+6. Note: for WebSadl installation, see [https://hub.docker.com/r/theiaide/sadl](https://hub.docker.com/r/theiaide/sadl).
 
 To verify that SADL is properly installed, do the following:
 1. Create a new Eclipse General project
