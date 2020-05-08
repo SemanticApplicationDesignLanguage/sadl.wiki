@@ -37,4 +37,4 @@ If you obtain the behavior described above you have a valid SADL editing environ
 
 While you're installing....
 
-You might want to install a graphing package to help you visualize your models. See the [Model Visualization](http://sadl.sourceforge.net/Visualization.html), section for SADL V3.
+You might want to install a graphing package to help you visualize your models. See the [Model Visualization](http://sadl.sourceforge.net/sadl3/Visualization.html), section for SADL V3.
