@@ -24,7 +24,7 @@ To verify that SADL is properly installed, do the following:
     * Enter a file name ending in ".sadl", e.g., MyFirstModel.sadl (Do not put spaces or other non-URL compatible characters in the file name.)
    * Finish
 
-3. The file should be opened in an editor window. There should be an error marker  on the first line of the file. Clicking on the error marker should display the message "mismatched input '<EOF>' expecting 'uri'.
+3. The file should be opened in an editor window. There should be an error marker  on the first line of the file. Clicking on the error marker should display the message "mismatched input `'<EOF>'` expecting 'uri'.
 4. Click in the first line right after the error marker to place the focus in the editor window and the cursor at the beginning of the first line. 
 5. Hold down the control key and press the space bar (the content assist request (CA) in Windows, check Window -> Preferences -> General -> Keys and find Content Assist to check key binding)
 6. "uri" should be filled in as that is the first non-comment word in every SADL file. Type in a valid URI in double quotes or request CA again to generate the default model URI. 
