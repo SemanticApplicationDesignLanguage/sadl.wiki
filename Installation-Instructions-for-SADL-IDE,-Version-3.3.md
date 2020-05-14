@@ -1,5 +1,5 @@
 Last revised 05/06/2020. Send questions and comments to [A. W. Crapo](mailto:crapo@research.ge.com).
-
+Note: these instructions are also available [here](http://sadl.sourceforge.net/sadl3/SadlV3Installation.html).
 ***
 
 1. If not already installed, install Java 1.8 or 1.9 from <http://www.java.com> (at least Java 1.8 required!). (See [How to check Java Version](http://sadl.sourceforge.net/sadl3/CheckJavaVersion.html).)
