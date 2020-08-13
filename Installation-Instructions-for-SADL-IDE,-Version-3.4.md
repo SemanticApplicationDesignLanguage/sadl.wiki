@@ -28,7 +28,7 @@ To verify that SADL is properly installed, do the following:
 4. Click in the first line right after the error marker to place the focus in the editor window and the cursor at the beginning of the first line. 
 5. Hold down the control key and press the space bar (the content assist request (CA) in Windows, check Window -> Preferences -> General -> Keys and find Content Assist to check key binding)
 6. "uri" should be filled in as that is the first non-comment word in every SADL file. Type in a valid URI in double quotes or request CA again to generate the default model URI. 
-7. Type "alias" or request CA again and choose "alias" 
+7. Type "alias" or request CA again (after inserting a space) and choose "alias" 
 8. Another request for CA will fill in the alias or prefix for the model(must be a single text string with no special characters)
 9. Add a period (.), the end of statement (EOS) character.
 10. The error marker should go away.
