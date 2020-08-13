@@ -1,4 +1,4 @@
-Last revised 05/06/2020. Send questions and comments to [A. W. Crapo](mailto:crapo@research.ge.com).
+Last revised 13/08/2020. Send questions and comments to [A. W. Crapo](mailto:crapo@research.ge.com) or [Alfredo Gabaldon] (mailto:alfredo.gabaldon@ge.com).
 
 Note: these instructions are also available [here](http://sadl.sourceforge.net/sadl3/SadlV3Installation.html).
 ***
