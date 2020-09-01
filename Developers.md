@@ -1,5 +1,5 @@
 This documentation is intended for those who wish to build SADL from source code and contribute to its development. Topics include:
-* [Creating a SADL development environment](BuildInstructions)
+* [Creating a SADL development environment](Build Instructions)
 
 Documentation on github enterprise: [https://enterprise.github.com/security#faq-3](https://enterprise.github.com/security#faq-3). Enterprise github should behave the same way as the normal github repository. 
 
