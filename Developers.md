@@ -1,5 +1,8 @@
 This documentation is intended for those who wish to build SADL from source code and contribute to its development. Topics include:
-* [Creating a SADL development environment](Build Instructions)
+* [Creating a SADL development environment](http://sadl.sourceforge.net/sadl3/developer/Sadl3BuildInstructions.html)
+* [Creating new plug-ins for additional reasoner/translator pairs]()
+* [Creating new built-ins for Jena Rules]()
+* [Creating extensions to the SADL grammar and IDE]()
 
 Documentation on github enterprise: [https://enterprise.github.com/security#faq-3](https://enterprise.github.com/security#faq-3). Enterprise github should behave the same way as the normal github repository. 
 
